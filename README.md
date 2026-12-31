@@ -1,219 +1,420 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,40:1a1a2e,70:16213e,100:0f3460&height=230&section=header&text=Anto%20Snowin&fontSize=60&fontColor=00d4ff&animation=fadeIn&fontAlignY=38&desc=⚡%20Full-Stack%20Developer%20%7C%20ML%20Enthusiast%20⚡&descAlignY=58&descSize=20&descColor=a0c4ff" />
-
-</div>
+<a id="top"></a>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=🚀+Building+Full-Stack+Web+Applications;🤖+Exploring+Machine+Learning+%26+AI;🧠+Turning+Data+into+Intelligent+Solutions;💡+Code+%7C+Create+%7C+Innovate" alt="Typing SVG" />
-</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:111b2e,70:16213e,100:0f3460&height=210&section=header&text=Anto%20Snowin%20Y&fontSize=56&fontColor=00d4ff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20AI%20Agents%20%26%20MLOps%20%E2%80%A2%20Web3&descAlignY=60&descSize=18&descColor=a0c4ff" alt="Anto Snowin Y Header Banner" />
+
+<a href="https://github.com/anto-snowin?tab=repositories">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=720&lines=Building+Multi-Agent+AI+Orchestration+Systems;Engineering+Full-Stack%2C+Real-Time+%26+3D+Web+Apps;Shipping+Smart+Contracts+%26+DeFi+Protocols;Turning+ML+Models+into+Production+MLOps+Pipelines;B.E.+CSE+%40+Chennai%2C+India+%7C+Open+to+Opportunities" alt="Typing SVG" />
+</a>
 
 <br/>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-00d4ff?style=for-the-badge&logo=checkmarx&logoColor=black" />
-  <img src="https://img.shields.io/badge/Full--Stack%20Dev-0f3460?style=for-the-badge&logo=stackblitz&logoColor=00d4ff" />
-  <img src="https://img.shields.io/badge/ML%20Enthusiast-1a1a2e?style=for-the-badge&logo=pytorch&logoColor=ee4c2c" />
+<p>
+  <a href="mailto:antosnowin07@gmail.com">
+    <img src="https://img.shields.io/badge/Open_to_Opportunities-00d4ff?style=for-the-badge&logo=rocket&logoColor=0d1117" alt="Open to Opportunities" />
+  </a>
+  <a href="https://portfolio-omega-seven-xp6n6ment7.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-0f3460?style=for-the-badge&logo=vercel&logoColor=00d4ff" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/anto-snowin-1b9666327/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/anto-snowin?tab=followers">
+    <img src="https://img.shields.io/github/followers/anto-snowin?style=for-the-badge&logo=github&label=Followers&color=16213e&labelColor=0d1117" alt="GitHub Followers" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=anto-snowin&color=00d4ff&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
+</p>
+
+<sub>
+  <a href="#about">About</a> &nbsp;•&nbsp;
+  <a href="#featured">Featured</a> &nbsp;•&nbsp;
+  <a href="#explorer">Project Explorer</a> &nbsp;•&nbsp;
+  <a href="#stack">Tech Stack</a> &nbsp;•&nbsp;
+  <a href="#analytics">Analytics</a> &nbsp;•&nbsp;
+  <a href="#pacman">Pac-Man</a> &nbsp;•&nbsp;
+  <a href="#connect">Connect</a>
+</sub>
+
 </div>
 
 ---
+
+<a id="about"></a>
 
 ## 🧑‍💻 About Me
 
 <table>
 <tr>
-<td valign="top" width="55%">
+<td valign="top" width="58%">
 
 ```bash
-┌─────────────────────────────────────────────┐
-│           anto@universe  ~  zsh             │
-├─────────────────────────────────────────────┤
-│                                             │
-│  $ whoami                                   │
-│  ▶  Anto Snowin                             │
-│                                             │
-│  $ cat role.txt                             │
-│  ▶  Full-Stack Dev & ML Enthusiast          │
-│                                             │
-│  $ cat now.json                             │
-│  {                                          │
-│    "status"   : "Open to Work  ✅",         │
-│    "building" : "AI-powered web apps 🚀",   │
-│    "learning" : "Deep Learning & LLMs 🧠",  │
-│    "location" : "India 🌍",                 │
-│    "coffee"   : "☕ × 3  (non-negotiable)", │
-│    "debug_tip": "Rubber duck method 🦆"     │
-│  }                                          │
-│                                             │
-│  $ █                                        │
-└─────────────────────────────────────────────┘
+╭───────────────────────────────────────────────────╮
+│               anto@chennai  ~  zsh                │
+├───────────────────────────────────────────────────┤
+│                                                   │
+│  $ whoami                                         │
+│  ▸ Anto Snowin Y                                  │
+│                                                   │
+│  $ cat profile.json                               │
+│  {                                                │
+│    "degree"   : "B.E. Computer Science & Engg",   │
+│    "location" : "Chennai, India",                 │
+│    "focus"    : [                                 │
+│      "Multi-Agent AI & Voice Systems",            │
+│      "Full-Stack, 3D & Real-Time Web",            │
+│      "MLOps & Smart-Contract Protocols"           │
+│    ],                                             │
+│    "status"   : "Open to SDE / AI-ML roles",      │
+│    "debug"    : "Rubber duck method",             │
+│    "fuel"     : "Coffee x3 (non-negotiable)"      │
+│  }                                                │
+│                                                   │
+│  $ █                                              │
+╰───────────────────────────────────────────────────╯
 ```
 
 </td>
-<td align="center" valign="middle" width="45%">
+<td align="center" valign="middle" width="42%">
 
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="Coding Animation" />
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="290" alt="Developer Coding Animation" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/⚡_Always-Building-00d4ff?style=flat-square" />&nbsp;
-<img src="https://img.shields.io/badge/☕_Powered-by_Coffee-6f4e37?style=flat-square" />
+<img src="https://img.shields.io/badge/Location-Chennai%2C%20India-0d1117?style=flat-square&logo=googlemaps&logoColor=00d4ff" alt="Chennai, India" />&nbsp;
+<img src="https://img.shields.io/badge/Builder-Systems%20%26%20AI-0d1117?style=flat-square&logo=probot&logoColor=00d4ff" alt="Builder" />
+
+<br/>
+
+<a href="mailto:antosnowin07@gmail.com">
+  <img src="https://img.shields.io/badge/Say%20Hi%20%E2%86%92-antosnowin07%40gmail.com-0f3460?style=flat-square&logo=gmail&logoColor=00d4ff" alt="Email Anto" />
+</a>
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-### 🎯 Skills in Progress
-
-```
-🌐  Full-Stack Dev       ████████████████████  90%
-🤖  Machine Learning     ████████████████░░░░  78%
-📊  Data Science         █████████████░░░░░░░  63%
-🧠  Deep Learning        ██████████░░░░░░░░░░  48%
-☁️  Cloud & DevOps       ███████░░░░░░░░░░░░░  36%
-```
-
 <details>
-<summary>✨ &nbsp;<b>More Fun Facts About Me</b></summary>
+<summary><b>⚡ Current Focus & Engineering Roadmap (Click to Expand)</b></summary>
+
 <br/>
 
-- 🔭 &nbsp; Currently building **AI-integrated full-stack applications**
-- 🌱 &nbsp; Deep diving into **LLMs, Neural Nets & MLOps**
-- 💬 &nbsp; Ask me about **React · Node.js · Python · ML models**
-- 🎯 &nbsp; 2025 Goals: **Ship 5 projects · Start contributing to Open Source**
-- 🕹️ &nbsp; Off the keyboard: **Gaming 🎮 · Sci-fi marathons 🚀 · Long walks 🌿**
-- 🦆 &nbsp; Secret weapon: **Rubber duck debugging — never underestimate it**
+- **Agentic Systems:** Evolving [**Scuderia**](https://github.com/anto-snowin/Scuderia) (multi-agent DAG coordination, A2A/MCP adapters, SSE telemetry) and [**Walter AI**](https://github.com/anto-snowin/walter) (Twilio Realtime voice assistant + MCP).
+- **Real-Time & 3D Engineering:** Building instanced WebGL venue visualization & concurrency-safe booking with [**Scorsese**](https://github.com/anto-snowin/Scorsese), plus GPS/WebSocket response platforms (**AEGIS FLOW**, **Caretrack**).
+- **Programmable Finance:** Designing accountable smart-contract rails with [**BELFORT**](https://github.com/anto-snowin/belfort) and [**SAUL**](https://github.com/anto-snowin/saul), alongside non-custodial DeFi analytics in [**Stavlos**](https://github.com/anto-snowin/stavlos).
+- **Production ML & Cloud:** Deepening skills in MLOps, Docker/CI-CD, distributed systems, and cloud deployment.
 
 </details>
 
-<br/>
-
----
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-
-### ⚡ Languages
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🌐 Frontend & Backend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-
-### 🤖 Machine Learning & Data
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### 🗄️ Databases & Cloud
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-
-### 🔧 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=anto-snowin&theme=matrix&no-frame=true&no-bg=true&margin-w=4&row=1" />
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anto-snowin&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=anto-snowin&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=ff6b6b&currStreakLabel=00d4ff" />
+<details>
+<summary><b>✨ Quick Facts & Beyond the Keyboard</b></summary>
 
 <br/>
 
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anto-snowin&layout=donut&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=ffffff" />
+- 🎓 **Education:** B.E. Computer Science & Engineering student based in **Chennai, India**
+- 💬 **Ask me about:** `Next.js` · `FastAPI` · `Go` · `Multi-Agent AI` · `Solidity` · `MLOps`
+- 🧩 **Foundations:** Built classic Computer Networks labs in Java ([**Anto_Snowin_CN**](https://github.com/anto-snowin/Anto_Snowin_CN)) covering ARP/RARP, CRC, Distance Vector, Link State & TCP chat
+- 🕹️ **Off the keyboard:** Gaming · Sci-fi marathons · Long walks · Rubber duck debugging
 
-</div>
+</details>
 
 ---
 
-## 🐍 Pac-Man eats my Contributions!
+<a id="featured"></a>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏎️ [Scuderia](https://github.com/anto-snowin/Scuderia)
+**Hybrid AI Agent Coordination Platform**
+
+F1 pit-crew-inspired orchestration layer uniting host subagents, runtime workers, external APIs, A2A agents, and MCP tools with DAG dependency barriers, SSE telemetry, and a 3D command center.
+
+![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+<a href="https://github.com/anto-snowin/Scuderia"><img src="https://img.shields.io/badge/Source_Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff" alt="Scuderia Repo" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### ☎️ [Walter AI](https://github.com/anto-snowin/walter)
+**Personal AI Voice Telephone Assistant**
+
+Answers incoming phone calls on your behalf via Twilio bidirectional media streams & OpenAI Realtime API, triages urgency, writes summaries + checklists, and exposes an MCP server with a Neo-Brutalist dashboard.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_Realtime-101010?style=flat-square&logo=openai&logoColor=white)
+
+<a href="https://github.com/anto-snowin/walter"><img src="https://img.shields.io/badge/Source_Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff" alt="Walter Repo" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎬 [Scorsese](https://github.com/anto-snowin/Scorsese)
+**3D Event Ticketing & Seat Visualization**
+
+Explore cinemas and 2,500-seat stadium bowls in instanced 3D, preview simulated eye-height views with ray-cast obstruction scoring, compare up to 4 seats, and book safely with row-level locking.
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Three.js](https://img.shields.io/badge/R3F-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+<a href="https://github.com/anto-snowin/Scorsese"><img src="https://img.shields.io/badge/Source_Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff" alt="Scorsese Repo" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 💳 [BELFORT](https://github.com/anto-snowin/belfort)
+**Programmable Multi-Stablecoin Payment Suite**
+
+Smart-contract invoicing (`InvoiceFlow`), streaming payroll (`SalaryStream`), milestone crowdfunding (`FundProof`), and arbiter escrow (`TrustPay`) with EIP-2612 one-tx permits & Fastify/Supabase indexer.
+
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+
+<a href="https://github.com/anto-snowin/belfort"><img src="https://img.shields.io/badge/Source_Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff" alt="BELFORT Repo" /></a>&nbsp;
+<a href="https://belfort-seven.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-00d4ff?style=flat-square&logo=vercel&logoColor=0d1117" alt="BELFORT Live" /></a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<a id="explorer"></a>
+
+## 🗂️ Interactive Project Explorer
+
+> Click any domain below to inspect more builds, architectures, and live deployments.
+
+<details open>
+<summary><b>🤖 AI, Voice & Emergency Systems (4 Projects)</b></summary>
+
+<br/>
+
+| Project | What It Does | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Scuderia** | Hybrid multi-agent coordination with DAG barriers, shared context snapshots, versioned artifacts & SSE telemetry | `Python` `FastAPI` `Next.js` `React Flow` `Three.js` | [Code](https://github.com/anto-snowin/Scuderia) |
+| **Walter AI** | Telephone AI assistant with real-time voice streams, urgent call triage, action checklists & Alexa/MCP integration | `TypeScript` `FastAPI` `Twilio` `OpenAI Realtime` `Supabase` | [Code](https://github.com/anto-snowin/walter) |
+| **AEGIS FLOW** | Moving green-wave emergency corridor simulator with SOS app, driver GPS app, OSRM routing & fail-safe signal state machine | `Python` `FastAPI` `TypeScript` `WebSocket` `Docker` | [Code](https://github.com/anto-snowin/agies_envision) · [Live](https://agies-envision.vercel.app) |
+| **Aegis (Hardware)** | Dynamic green-wave prototype pairing FastAPI + MQTT with physical ESP32 dual-approach traffic signal hardware | `Python` `C++` `MQTT` `ESP32` `JavaScript` | [Code](https://github.com/anto-snowin/Aegis) |
+
+</details>
+
+<details>
+<summary><b>🌐 Full-Stack, 3D & Real-Time Web (4 Projects)</b></summary>
+
+<br/>
+
+| Project | What It Does | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Scorsese** | Interactive 3D venue ticketing platform with eye-height preview, geometry-tier scoring & race-free seat holds | `Go` `Next.js 16` `R3F` `PostGIS` `Redis` | [Code](https://github.com/anto-snowin/Scorsese) |
+| **Caretrack** | Zero-refresh GPS tracking & geofencing for dementia care with patient SOS, safe/danger zones & live caretaker map | `Next.js 15` `Express 5` `Socket.IO` `Leaflet` `MongoDB` | [Code](https://github.com/anto-snowin/envision_7Rngers) · [Live](https://envision-7-rngers.vercel.app) |
+| **Lemore (TravelPlan)** | Personalized travel planner with budget feasibility checks, rule-based recommendations, cart/booking & admin dashboard | `React 18` `TypeScript` `Node.js` `Express` `MongoDB` | [Code](https://github.com/anto-snowin/lemore) |
+| **Personal Portfolio** | Deployed personal showcase highlighting skills, featured work & contact channels | `HTML` `CSS` `Vercel` | [Code](https://github.com/anto-snowin/portfolio) · [Live](https://portfolio-omega-seven-xp6n6ment7.vercel.app) |
+
+</details>
+
+<details>
+<summary><b>⛓️ Web3, DeFi & Smart Contracts (4 Projects)</b></summary>
+
+<br/>
+
+| Project | What It Does | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **BELFORT** | Four composable payment modules (`InvoiceFlow`, `SalaryStream`, `FundProof`, `TrustPay`) with emergency pause & exact-transfer guards | `Solidity` `TypeScript` `Fastify` `Supabase` | [Code](https://github.com/anto-snowin/belfort) · [Live](https://belfort-seven.vercel.app) |
+| **SAUL** | Startup financing & investor-protection vaults on Base Sepolia with conditional budgets, evaluator milestones & quorum votes | `Solidity` `TypeScript` `PLpgSQL` | [Code](https://github.com/anto-snowin/saul) |
+| **Stavlos** | Non-custodial cross-chain stablecoin yield analytics & backtesting across Aave, Compound, Morpho & Spark (read-only RPC) | `Python` `FastAPI` `SQLite` `TypeScript` | [Code](https://github.com/anto-snowin/stavlos) |
+| **Web3 Brutal Blog** | Polygon Amoy & IPFS-backed blogging platform featuring a Neo-Brutalist toon-style UI and `BlogRegistry` contract | `Next.js` `Solidity` `Hardhat` `MongoDB` `Tailwind` | [Code](https://github.com/anto-snowin/Brutal_blog) · [Live](https://anto-snowin.github.io/Brutal_blog/) |
+
+</details>
+
+<details>
+<summary><b>📊 ML, Data Science & MLOps (2 Projects)</b></summary>
+
+<br/>
+
+| Project | What It Does | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Churn MLOps** | End-to-end IBM Telco churn pipeline (7,043 rows, Optuna-tuned GB **0.851 ROC-AUC**) with DVC, MLflow, SHAP, FastAPI, Streamlit & CI/CD | `Python` `MLflow` `DVC` `SHAP` `Docker` `GitHub Actions` | [Code](https://github.com/anto-snowin/churn-mlops) |
+| **Netflix Stock Predictor** | Time-series stock price forecasting with LSTM networks served through Flask API and Streamlit UI | `Python` `LSTM` `Flask` `Streamlit` | [Code](https://github.com/anto-snowin/netflix-stock-predictor) |
+
+</details>
+
+<details>
+<summary><b>📚 CS Coursework & Utilities (1 Highlight)</b></summary>
+
+<br/>
+
+| Project | What It Does | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Computer Networks Labs** | Socket & protocol implementations in Java: ARP, RARP, CRC, Distance Vector, Link State & TCP chat client/server | `Java` `TCP/IP` | [Code](https://github.com/anto-snowin/Anto_Snowin_CN) |
+
+</details>
+
+---
+
+<a id="stack"></a>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<a href="https://github.com/anto-snowin?tab=repositories">
+  <img src="https://skillicons.dev/icons?i=py,ts,go,js,java,c,cpp,solidity,react,nextjs,tailwind,fastapi,nodejs,express,flask,django,postgres,mongodb,redis,sqlite,docker,git,github,linux,vscode,postman,tensorflow,sklearn,threejs&perline=10" alt="Anto Snowin Tech Stack Icons" />
+</a>
+
+</div>
+
+<br/>
+
+<details>
+<summary><b>🔍 View Categorized Stack & Tools</b></summary>
+
+<br/>
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `TypeScript` · `JavaScript` · `Go` · `Solidity` · `Java` · `C / C++` · `SQL / PLpgSQL` · `HTML5 / CSS3` |
+| **Frontend & 3D** | `React 19` · `Next.js` · `Tailwind CSS` · `Three.js` · `React Three Fiber` · `React Flow` · `Leaflet` · `Framer Motion / GSAP` |
+| **Backend & Realtime** | `FastAPI` · `Go net/http` · `Node.js` · `Express` · `Fastify` · `Flask / Django` · `WebSockets` · `Socket.IO` · `SSE` · `MCP` |
+| **AI, ML & MLOps** | `Multi-Agent Orchestration` · `OpenAI Realtime` · `scikit-learn` · `TensorFlow / LSTM` · `SHAP` · `Optuna` · `MLflow` · `DVC` · `Streamlit` |
+| **Web3 & Security** | `Solidity` · `Hardhat` · `Ethers.js` · `EIP-2612 Permits` · `Base Sepolia` · `Polygon Amoy` · `IPFS` · `Circom` |
+| **Data & Infra** | `PostgreSQL / PostGIS` · `Supabase (RLS)` · `MongoDB` · `Redis` · `SQLite` · `MySQL` · `Firebase` · `Docker` · `GitHub Actions` · `MQTT / ESP32` |
+
+</details>
+
+---
+
+<a id="analytics"></a>
+
+## 📊 GitHub Analytics & Trophies
+
+<div align="center">
+
+<img width="100%" src="https://github-trophies.vercel.app/?username=anto-snowin&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Anto Snowin GitHub Trophies" />
+
+<br/><br/>
+
+<img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anto-snowin&theme=tokyonight" alt="GitHub Profile Summary Details" />
+
+<br/>
+
+<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anto-snowin&theme=tokyonight" alt="GitHub Stats Summary" />
+<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anto-snowin&theme=tokyonight" alt="Top Languages by Repo" />
+
+<br/><br/>
+
+<img width="62%" src="https://streak-stats.demolab.com?user=anto-snowin&hide_border=true&background=0d1117&ring=00d4ff&fire=ff6b6b&currStreakLabel=00d4ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Contribution Streak" />
+
+</div>
+
+<details>
+<summary><b>📈 Expand Deep Analytics (Activity Graph, Commit Languages & Coding Hours in IST)</b></summary>
+
+<br/>
+
+<div align="center">
+
+<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=anto-snowin&bg_color=0d1117&color=c9d1d9&line=00d4ff&point=ffffff&area=true&area_color=00d4ff&hide_border=true&title_color=00d4ff" alt="GitHub Activity Graph" />
+
+<br/><br/>
+
+<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anto-snowin&theme=tokyonight" alt="Most Committed Languages" />
+<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anto-snowin&theme=tokyonight&utcOffset=5.5" alt="Productive Coding Hours (IST)" />
+
+</div>
+
+</details>
+
+---
+
+<a id="pacman"></a>
+
+## 🕹️ Pac-Man Eats My Contributions
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anto-snowin/anto-snowin/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anto-snowin/anto-snowin/output/github-contribution-grid-snake.svg" />
-  <img alt="pacman eating contributions" src="https://raw.githubusercontent.com/anto-snowin/anto-snowin/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anto-snowin/anto-snowin/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anto-snowin/anto-snowin/output/pacman-contribution-graph.svg" />
+  <img width="95%" alt="Pac-Man eating Anto Snowin's GitHub contribution graph" src="https://raw.githubusercontent.com/anto-snowin/anto-snowin/output/pacman-contribution-graph-dark.svg" />
 </picture>
 
-> ⚙️ *Powered by [Platane/snk](https://github.com/Platane/snk) — see `.github/workflows/snake.yml` to set this up!*
+<br/>
+
+<sub>Auto-generated daily via <a href=".github/workflows/pacman.yml"><code>.github/workflows/pacman.yml</code></a> using <a href="https://github.com/abozanona/pacman-contribution-graph">pacman-contribution-graph</a>.</sub>
 
 </div>
 
----
+<details>
+<summary><b>🟩 View Instant Live Contribution Heatmap</b></summary>
 
-## 📈 Activity Graph
+<br/>
 
 <div align="center">
-
-[![Anto's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=anto-snowin&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
+  <img width="92%" src="https://ghchart.rshah.org/00d4ff/anto-snowin" alt="Live GitHub Contribution Heatmap" />
 </div>
 
+</details>
+
 ---
 
-## 🌐 Connect With Me
+<a id="connect"></a>
+
+## 🤝 Connect & Collaborate
 
 <div align="center">
 
-<!-- Replace # with your real profile URLs when ready -->
-<a href="#">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:your-email@example.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="#">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-</a>
-<a href="https://github.com/anto-snowin">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+Have a project idea, internship/role opportunity, or want to collaborate on AI agents, full-stack systems, or Web3? Let's talk!
+
+<br/>
+
+<p>
+  <a href="https://www.linkedin.com/in/anto-snowin-1b9666327/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:antosnowin07@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://x.com/antosnowin07">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
+  </a>
+  <a href="https://www.instagram.com/anto_snowin/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://portfolio-omega-seven-xp6n6ment7.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-0f3460?style=for-the-badge&logo=vercel&logoColor=00d4ff" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/anto-snowin">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=anto-snowin&color=00d4ff&style=for-the-badge&label=PROFILE+VIEWS)
+<sub><a href="#top">⬆ Back to Top</a></sub>
 
 </div>
 
-<br/>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,40:16213e,70:1a1a2e,100:0d0d0d&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,40:16213e,70:111b2e,100:0d1117&height=120&section=footer" alt="Footer Banner" />
